@@ -114,3 +114,14 @@ f<char> (go to character), f<char> then % (matching bracket)
 x, dw, dd, d<no_of_lines_to_delete>d, u, p, yy  
 vi<symbol> (select text inside this)  
 ```
+
+## Compiling C & C++ Program:
+```sh
+sudo apt install gcc
+gcc file.c -o file
+./file
+
+sudo apt install g++
+g++ file.cpp -o file
+./file
+```
