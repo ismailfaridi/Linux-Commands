@@ -17,11 +17,11 @@ unzip
 ```sh
 clear, CTRL+L, CTRL+U, CTRL+K, CTRL+Y, CTRL+A, CTRL+E  
 history, !<command_no_in_history>, CTRL+R then type anything  
-find . -type f -size +100k, find /home/ism -type d -size +100M  
+find . -type f -size +100k, find /home/ism -type d -size +100M, find / -name ls -print 2> /dev/null  
 grep <"find_str"> <file.ext>, cat <file.txt> | grep "find_str" | wc  
 ls | grep <file_ext>, grep -r <"text"> .  
 tail <file>, tail <file> | wc, tail -f <file>  
-echo "<text>" > <file>, echo "<text>" >> <file>  
+grep "<text>" < <file>, echo "<text>" > <file>, echo "<text>" >> <file>, ls <file> 2> <error.log>  
 date, cal, whoami, passwd, whatis <command>, man <command>  
 ```
 
