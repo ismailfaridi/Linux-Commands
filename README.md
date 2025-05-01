@@ -21,7 +21,8 @@ find . -type f -size +100k, find /home/ism -type d -size +100M, find / -name ls 
 grep <"find_str"> <file.ext>, cat <file.txt> | grep "find_str" | wc  
 ls | grep <file_ext>, grep -r <"text"> .  
 tail <file>, tail <file> | wc, tail -f <file>  
-grep "<text>" < <file>, echo "<text>" > <file>, echo "<text>" >> <file>, ls <file> 2> <error.log>  
+grep "<text>" < <file>, echo "<text>" > <file>, echo "<text>" >> <file>, ls <file> 2> <error.log>
+mkfifo <fifo1>, man ls > ls.dat, cat ls.dat | grep ls | wc -l &, sort < ls.dat | tee fifo1 | wc    // & -> run this process in bg, tee -> takes input from stdin, write data into file and stdout, mkfifo to create named pipe for IPC b/w related/unrelated processes  
 date, cal, whoami, passwd, whatis <command>, man <command>  
 ```
 
