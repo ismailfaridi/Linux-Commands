@@ -45,8 +45,9 @@ df, df -h, du, du -h, du -sh, du -sh *
 
 ## Process Management:
 ```sh
-top, htop, ps u, ps au, ps aux, ps aux | grep <software>  
-kill -9 <process-id-of-software>, killall <software>  
+top, htop, ps u, ps au, ps aux, ps aux | grep <software>, ps -e, ps -l, ps -u, ps -u root | more
+fg <%job_id>, bg <%job_id>, jobs, Ctrl-Z, Ctrl-C    
+kill -9 <process-id-of-software>, killall <software>, kill -l  
 tail -f <file>, ps aux | grep tail, kill -9 <PID>  
 ```
 ## System:
