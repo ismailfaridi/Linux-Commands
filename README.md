@@ -127,3 +127,14 @@ sudo apt install g++
 g++ file.cpp -o file
 ./file
 ```
+
+
+# System Administration
+
+## Run Process Even if Connection Breaks
+```sh
+nohup python3 script.py > script.log &
+tail -f script.log
+ps aux | grep script
+kill -9 <PID>
+```
