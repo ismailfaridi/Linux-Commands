@@ -138,3 +138,6 @@ tail -f script.log
 ps aux | grep script
 kill -9 <PID>
 ```
+
+## Other Concepts
+- Passwordless Login (ssh-keygen, ssh-copy-id)
