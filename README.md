@@ -11,7 +11,7 @@ sudo dpkg -i <package.deb>, sudo dpkg -r <package>
 ## Packages:
 ```sh
 unzip
-sudo apt install links
+sudo apt install links, links <URL/IP>
 ```
 
 ## Useful:
